@@ -16,7 +16,7 @@ Teamroq depends on various other systems. Before installing Teamroq, please ensu
 
 * Clone the repository into your local machine.
 * Update your database credentials in database.yml in production section.
-* Run the following commands to create databases
+* (If you are deploying through capistrano, you can skip this step)Run the following commands to create databases.
 
 `rake db:create db:schema:load RAILS_ENV=PRODUCTION`
 
