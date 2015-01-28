@@ -16,8 +16,8 @@ Teamroq depends on various other systems. Before installing Teamroq, please ensu
 
 * Clone the repository into your local machine.
 * In the config folder copy contents of database.yml.example to new file 'database.yml'
-* In the config folder copy contents of database.yml.example to new file 'database.yml'
-
+* In the config folder copy contents of redis.yml.example to new file 'redis.yml'
+* In the config folder copy contents of private_pub.yml.example to new file 'private.yml'
 * Update your database credentials in database.yml in production section.
 * (If you are deploying through capistrano, you can skip this step)Run the following commands to create databases.
 
